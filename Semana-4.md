@@ -16,6 +16,21 @@
 int* dataPtr = &data;
 printf(data);
 printf(dataPtr);
-printf(*dataPtr);`
+printf(*dataPtr)`
+
+* Imprimió lo siguiente:
+1. 55
+2. Dirección 
+3. 55
+
+##  El profesor explicar el tema Sharing en punteros, tomamos apuntes sobre este.
+* Cuando más de un puntero apunta a la misma data.
+* Puede ser Shallow Copy o Deep Copy.
+
+**Shallow Copy:**
+El segundo puntero copia la dirección a la que apunta el primer puntero, por lo que los dos apuntan al mismo espacio de memoria.
+
+**Deep Copy:**
+El segundo puntero copia la data a la que apuntaba el primer puntero, puede ser Memcpy o Strcpy.
 
 
