@@ -43,6 +43,8 @@ Algunos métodos:
  3. Escoger la función donde menos se den
  4. Son bastante caras
 
+* Nos asignan la tarea de "Cómo lidiar con colisiones"
+
 
 
 # 29/8/19
