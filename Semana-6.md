@@ -20,5 +20,30 @@ Valen un T y el valor de T es dependiente de la arquitectura.
 **Operadores Lògicos:** ==, !=, and, or
 **Jumps:** valores de retorno, llamadas a mètodos..
 **Accesos a estructuras indexadas**: Acceder a un elemento de una lista
+
 ### Realizamos una actividad de contar instrucciones
+## Vemos el tema de Algoritmos de búsqueda 
+ 1. Búsqueda Secuencial
+ 2. Búsqueda Binaria
+ 3. Búsqueda por Interpolación 
+
+## Hashing 
+Mapear un conjunto grande de datos en uno más pequeño. Llave - índice 
+Algunos métodos:
+ 1. Restas sucesivas
+ 2. Aritmética Modular
+ 3. Mid-Square 
+ 4. Método truncado
+ 5. Folding    
+
+### ¿Cuál es el principal problema de los hash?
+**Colisiones:**
+ 1. Dos o más llaves con el mismo índice
+ 2. Son prácticamente inevitables
+ 3. Escoger la función donde menos se den
+ 4. Son bastante caras
+
+
+
+
 
