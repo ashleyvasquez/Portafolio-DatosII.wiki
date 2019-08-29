@@ -6,10 +6,11 @@
 
 ## Seguimos con el tema de Anàlisis de algoritmos y realizamos apuntes.
 ## Complejidad de tiempo
-* Puede ser la cantidad de operaciones bàsicas matemàticas que realiza
+Puede ser la cantidad de operaciones básicas matemáticas que realiza
 ### Velocidad de reloj
-* Cuantas instrucciones por ciclo de reloj o  por segundo
-* Cantidad de instrucciones elementales vs instruccines complejas
+Cuantas instrucciones por ciclo de reloj o  por segundo
+
+Cantidad de instrucciones elementales vs instrucciones complejas
 
 ### Instrucciones de tiempo constantes 1T
 
@@ -21,7 +22,7 @@ Valen un T y el valor de T es dependiente de la arquitectura.
 **Jumps:** valores de retorno, llamadas a mètodos..
 **Accesos a estructuras indexadas**: Acceder a un elemento de una lista
 
-### Realizamos una actividad de contar instrucciones
+* Realizamos una actividad de contar instrucciones
 ## Vemos el tema de Algoritmos de búsqueda 
  1. Búsqueda Secuencial
  2. Búsqueda Binaria
