@@ -50,6 +50,46 @@ Algunos métodos:
 
 # 29/8/19
 
+## Pathfinding
+Busca la ruta más corta entre dos puntos, está basado en dijkstra.
+### Forma simple
+Sin obstáculos, se compara X y Y
+
+### Random Bouncing
+Cuando encuentra un obstáculo se mueve a otra posición random, es estúpido y no encuentra el objetivo.
+
+### Object Tracing 
+Bordea el obstáculo
+
+### Breadth-First search
+Ineficiente, calcula todas las celdas, movimientos horizontales, verticales y diagonales.
+
+### Distance-First Search
+El movimiento diagonal tiene mayor costo que el horizontal y vertical.
+
+### Better Heuristic Pathfinding
+Más rápido.
+
+### A*
+Preciso, rápidp, muy utilizado en video juegos, extremadamente configurable.
+
+**F = G + H**
+
+**G:** Costo de moverse desde el punto inicial hacia cualquier celda de la matriz.
+
+**H:** Costo de moverse desde cualquier celda hacia el objetivo.
+
+**Métodos para calcular H:** 
+1. Distancia de Euclidean
+2. Manhattan Distance 
+
+* Hicimos una actividad para activarnos
+* Hicimos una actividad para practicar A*
+
+
+
+
+
 
 
 
