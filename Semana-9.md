@@ -69,14 +69,85 @@ Internos: son relacionados con la estructura y atributos estáticos.
 Externos: Cómo el sistema debe comportarse ante ciertas circunstancias.
 
 
+# 19/9/19
+
+## Algoritmos genéticos
+
+* John Henry Holland, proceso biológicos de evolución
+* Basado en conceptos como Selección Natural, Herencia Hereditaria, y Mutaciones.
+* Heuristico
+* Utiliza el factor de las búsquedas random para optimizar problemas, no es totalmente random
+* Random + Análisis histórico genético
+* Simula el proceso de selección natural
+
+Que tiene que estar definido?
+
+* Representación genética para el dominio de la solución
+* Función de fitness para evaluar el dominio de solución
+
+Conceptos importantes:
+
+* Células(cadena de ADN)
+* Cromosoma: Conjunto de genes (bloques de ADN)
+* Genotipo: Conjunto de genes responsables de una característica especial.
+* Mutación: Errores durante la reproducción.
+* Fitness: Qué tanto se puede reproducir un individuo antes de morir.
+
+¿Cómo funciona?
+
+* Inicia con una población random
+* En cada generación se calcula el fitness a cada individuo 
+* De cada generación se seleccionan los mejores individuos para que se reproduzcan entre ellos.
+* Algunos individuos son descartados de la nueva población y solo quedan los de la nueva generación.
+
+¿Cuando se detiene?
+ 
+* Poniendo un máximo de generaciones.
+* Cuando no se ven cambios genéticos en las nuevas generaciones.
+* Cuando el objetivo es llegar a un tipo de individuo en específico (Puede pasar que nunca se encuentre).
+
+Mas definiciones
+* Individuo: Una posible solución.
+* Población: Un grupo con todos los individuos.
+* Search Space: Todas las posibles soluciones que se pueden evaluar en un problema.(Solo algunas soluciones son las correctas).
+* Cromosoma: Huella.
+* Rasgo: Aspecto de un individuo.
+* Genoma: Colección de cromosomas por un individuo.
+
+Representación de las soluciones
+
+* Representación de una solución en arreglos de bits.
 
 
+Vectores de bits: 
 
+* Arreglas que guardan bits(No desperdicia espacio).
+* Para compresion y encriptación
 
+Fitness Function
 
+* Nos permite definir cuales soluciones tienen más posibilidad de sobrevivir o de reproducirse
+* Ejemplo del algoritmo de la mochila: 
 
+**Importante:**
+
+Flujo: Población inicial-> Fitness -> Cruzar -> Mutación/Inversión a algunos -> Los nuevos se introducen en la solución.
+
+Población inicial: Totalmente random, la población puede crecer o mantenerse, se pueden definir sectores donde se va a busca la solución.
+
+Selección: Los individuos son seleccionados a partir de su valor fitness
+
+Reproducción: Se hace mediante el crucec, la mutación y la inversion, para cada nueva solución se selecciona un par de padres.
+
+Mutación: Bit random y le agregamos un 1, baja probabilidad. 
+
+Inversión: Se selecciona una cadena de bits y se le saca complemento.
 
 
 
 
  
+
+
+
+
