@@ -1,4 +1,4 @@
-# 11/9/19
+# 10/9/19
 
 * Vemos y comentamos ejemplos sobre Profesional vs Empírico
 ## POO
