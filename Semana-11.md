@@ -14,5 +14,18 @@ _Cabezas de lectura y escritura:_ Son una interfaz entre superficies magnéticas
 
 _Cilindro X:_ Pistas X de todos los platos.
 
+_SATA:_ Serial
+_PATA:_ Paralelo 
+
+### Arreglos de discos
+
+_Data Striping:_ Dividir un archivo en varias partes.
+
+_Mirrorig:_ Replicar discos duros en espacios físicos diferentes para garantizar la continuidad de un sistema.
+
+_Bit de paridad:_ Es un bit que se agrega al final de una cadena de bits e indica si el número de bits en un string es par o impar. Bit de paridad par(1 si es impar el número de unos) y bit de paridad impar(1 si es par el numero de unos).
+
+* 11001100  Impar:110011001 Par:110011000
+* 11111011  Impar: 111110110 Impar: 111110111
 
 
