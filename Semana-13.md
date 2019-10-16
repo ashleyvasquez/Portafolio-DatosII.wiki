@@ -26,5 +26,34 @@ Es una abstracción que provee una forma de almacenar información en un discco 
 * Records de tamaño fijo
 * Árbol de record
 
+### File Types
+* Regular files: cotiene información del usuario
+* Directorios: Archivos especiales para darle seguimiento o saber donde se encuentran los archivos.
+* Archivos de caracteres especiales: Relacionado a I/O
+* Binary files: Permiten ejecutar programas
+
+### File Access
+**Acceso secuencial:**
+* En los primeros sistemas operativos.
+* Permite leer bytes o records en cualquier orden.
+
+### File System Implementation
+**Layout de un file System**
+
+* Master Boot Record
+
+**Files**
+
+* Localización continua
+Problema: Fragmentación
+
+* Lista enlazada
+Problema: No hay acceso random
+
+* I -Nodes (index-nodes):Asociar cada archivo a una estructura de datos que lista los atributos
+
+
+
+
 
 
