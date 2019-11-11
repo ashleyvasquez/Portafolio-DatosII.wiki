@@ -19,8 +19,44 @@ Dependencia entre dos módulos o clases de un sistema.
 ### Cohesión: 
 Relación o dependencia entre los componentes de una misma clase.
 
-## UML
+# UML
 Lenguaje estándar para escribir software
 Está muy relacionado con POO 
 
 * Realizamos la Actividad #1 del portafolio.
+
+# 12/9/19
+_¿Por qué es necesario modelar?_
+Para mitigar riesgos
+## Tipos de modelos UML
+* Modelo funcional
+* Modelos de Objetos
+* Modelo Dinámico
+
+## Modelo Funcional
+* Diagrama de casos de uso: Intercambio de mensajes entre usuarios.
+## Modelo de objetos:
+* Diagrama de clases
+* Diagrama de componentes
+* Deployment diagram
+## Modelo dinámico
+* Diagrama de secuencia
+
+# Patrones de diseño
+Solución reutilizable general a un problema común en un contexto específico.
+* Regularidad discernible
+* Reutilizar soluciones que hayan servido en el pasado
+* Una forma de resolver el problema
+* Conocido a nivel mundial
+* Cada patrón tiene nombre, problema, solución y consecuencias.
+* Tienen propósito y alcance
+## Creacional
+Encapsula el conocimiento de clases concretas y oculta como se crean las instancias.
+### Builder
+ Crea las partes por separado.
+## Estructural
+Composición entre objetos y clases
+### Facade
+Interfaz unificada de un conjunto de interfaces complejas
+### Adapter
+Dos clases u objetos incompatibles puedan trabajar juntos.
