@@ -1,6 +1,7 @@
 # 6/8/19
 ## El profesor nos explica el tema de Gestión de de Memoria, realizamos apuntes sobre este.
 ### Memory Layout
+»Buscar la imagen
 ### Stack:
 * Es una pila LIFO.
 * Cada frame es una llamada de una función.
@@ -9,6 +10,12 @@
     2. Línea de retorno.
     3. Argumentos o parámetros del método.
 * Interactúa indirectamente con el programador.
+
+
+
+
+
+
 ### Heap:
 * Interactúa directamente con el programador.
 * Asigna, re dimensiona y libera memoria.
