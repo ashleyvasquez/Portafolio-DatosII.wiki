@@ -4,7 +4,7 @@
 * Apunta a un espacio de memoria donde está guardado el valor.
 * Es un tipo de dato especial.
 * El espacio de un puntero es siempre el de un integer.
-* Se especifica el tipo de dato ara saber el espacio al que se va a apuntar.
+* Se especifica el tipo de dato para saber el espacio al que se va a apuntar.
 * _&_ : Asignar el valor a un puntero.
 * _*_ : Obtener el valor de un puntero.
 * Es importante inicializar siempre los punteros.
