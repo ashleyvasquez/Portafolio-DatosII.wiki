@@ -11,11 +11,6 @@
     3. Argumentos o parámetros del método.
 * Interactúa indirectamente con el programador.
 
-
-
-
-
-
 ### Heap:
 * Interactúa directamente con el programador.
 * Asigna, re dimensiona y libera memoria.
