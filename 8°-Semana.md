@@ -5,19 +5,19 @@
 Paradigma orientado a objetos
 
 ### Herencia: 
-Transmite atributos de una clase padre a una clase hija
+Transmite atributos de una clase padre a una clase hija, incluye toda la operación de los datos del padre
 ### Clase abstracta:
-Define una interfaz común para las subclases
+Define una interfaz común para las subclases, no tiene instancia, métodos que no están definidos(no esta el detalle) se llaman métodos abstractos.
 ### Override: 
-Capacidad de heredar de una clase padre y cambiarlo
+Capacidad de heredar de una clase padre y reescribir el comportamiento.
 ### Overload: 
 Dos métodos con el mismo nombre pero con argumentos diferentes, ya sea en cantidad o tipo.
 ### Polimorfismo: 
-Tratar objetos diferentes como iguales cuando son creados a partir de una misma clase padre.
+Tratar objetos diferentes como iguales cuando son creados a partir de una misma clase padre. Dynamic Binding sustituir objetos que tienen interfaces iguales 
 ### Acoplamiento: 
-Dependencia entre dos módulos o clases de un sistema.
+Dependencia entre dos módulos o clases de un sistema.(Baja)
 ### Cohesión: 
-Relación o dependencia entre los componentes de una misma clase.
+Dependencia entre los componentes de una misma clase.(Alta)
 
 # UML
 Lenguaje estándar para escribir software
@@ -34,7 +34,7 @@ Para mitigar riesgos
 * Modelo Dinámico
 
 ## Modelo Funcional
-* Diagrama de casos de uso: Intercambio de mensajes entre usuarios.
+* Diagrama de casos de uso. 
 ## Modelo de objetos:
 * Diagrama de clases
 * Diagrama de componentes
